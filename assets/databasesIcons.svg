@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="48" viewBox="0 0 856 256" role="img" aria-label="SQL Server, Oracle SQL, PL/SQL">
+  <style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;font-weight:800;text-anchor:middle;fill:#fff}</style>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <path d="M56 66v124c0 20 32 34 72 34s72-14 72-34V66z" fill="#cc2927"/>
+  <ellipse cx="128" cy="66" rx="72" ry="30" fill="#f0716c"/>
+  <text x="128" y="178" font-size="64">SQL</text>
+  <rect x="300" width="256" height="256" rx="60" fill="#c74634"/>
+  <rect x="344" y="78" width="168" height="100" rx="50" fill="none" stroke="#fff" stroke-width="26"/>
+  <rect x="600" width="256" height="256" rx="60" fill="#242938"/>
+  <text x="728" y="120" font-size="88">PL/</text>
+  <text x="728" y="204" font-size="88" style="fill:#f2806f">SQL</text>
+</svg>
