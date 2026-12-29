@@ -1,4 +1,4 @@
-<p><img src="assets/header.png" width="100%" alt="Shuaib Al-Bulushi, Software Engineer in Muscat, Oman. Back-end development with Java, Spring Boot, C# and ASP.NET Core." /></p>
+<p><img src="assets/header.svg" width="100%" alt="Shuaib Al-Bulushi, Software Engineer in Muscat, Oman. Back-end development with Java, Spring Boot, C# and ASP.NET Core." /></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shuaib-al-bulushi-014515452"><img src="https://img.shields.io/badge/LinkedIn-1f6f5c?style=for-the-badge" alt="LinkedIn" /></a>
