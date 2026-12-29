@@ -50,19 +50,19 @@ I'm a Software Engineering graduate from the University of Technology and Applie
 <table>
   <tr>
     <td><b>Languages</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,cs,python,js,php&theme=dark" /><img src="https://skillicons.dev/icons?i=java,cs,python,js,php&theme=light" height="40" alt="Java, C#, Python, JavaScript, PHP" /></picture></td>
+    <td><img src="https://skillicons.dev/icons?i=java,cs,python,js,php" height="40" alt="Java, C#, Python, JavaScript, PHP" /></td>
   </tr>
   <tr>
     <td><b>Frameworks</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,dotnet,react,flutter,nodejs,express&theme=dark" /><img src="https://skillicons.dev/icons?i=spring,dotnet,react,flutter,nodejs,express&theme=light" height="40" alt="Spring, .NET, React, Flutter, Node.js, Express" /></picture></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,dotnet,react,flutter,nodejs,express" height="40" alt="Spring, .NET, React, Flutter, Node.js, Express" /></td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb&theme=dark" /><img src="https://skillicons.dev/icons?i=mongodb&theme=light" height="40" align="middle" alt="MongoDB" /></picture> &nbsp;<code>SQL Server</code> <code>Oracle SQL</code> <code>PL/SQL</code></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="MongoDB" /> <img src="assets/databasesIcons.svg" height="40" alt="SQL Server, Oracle SQL, PL/SQL" /></td>
   </tr>
   <tr>
     <td><b>Tools</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,visualstudio&theme=dark" /><img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,visualstudio&theme=light" height="40" alt="Git, GitHub, Postman, Figma, VS Code, Visual Studio" /></picture></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,visualstudio" height="40" alt="Git, GitHub, Postman, Figma, VS Code, Visual Studio" /></td>
   </tr>
 </table>
 
